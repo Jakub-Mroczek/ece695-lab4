@@ -1,0 +1,109 @@
+cd ../apps/ostests; make && make run
+make[1]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/ostests'
+cd ostests; make
+make[2]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/ostests/ostests'
+make[2]: Nothing to be done for 'top'.
+make[2]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/ostests/ostests'
+make[1]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/ostests'
+make[1]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/ostests'
+cd ../../bin; dlxsim -x os.dlx.obj -a -D F -u ostests.dlx.obj; ee469_fixterminal
+Stack=0x1fffc4, pc starting at 0x18f20
+Got 4 arguments.
+Available memory: 0x53204 -> 0x200000.
+Argument count is 4.
+Argument 0 is -D.
+Argument 1 is F.
+Argument 2 is -u.
+Argument 3 is ostests.dlx.obj.
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 1, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 2, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 3, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 4, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 5, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 6, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 7, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 8, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 9, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 10, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 11, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 12, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 13, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 14, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 15, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 16, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 17, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 18, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 19, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 20, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 21, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 22, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 23, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 24, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 25, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 26, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 27, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 28, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 29, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 30, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 31, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 32, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 33, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 34, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 35, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 36, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 37, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 38, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 39, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 40, Disk Writes = 0, Miss Handling Latency = 4.00ms
+DfsOpenFileSystem: filesystem opened successfully
+
+Starting OS tests
+
+Test 1: Basic read/write
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 41, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Wrote 0xDEADBEEF (1074790400 bytes)
+Read 0xDEADBEEF (1074790400 bytes)
+PASS
+
+Test 2: Non-aligned write
+Cache Miss: Hit Rate = 4.545%, Miss Rate = 95.455%, Disk Reads = 42, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Wrote 347 bytes at offset 137
+Read 347 bytes
+PASS
+
+Test 3: Large file with indirect
+Cache Miss: Hit Rate = 8.511%, Miss Rate = 91.489%, Disk Reads = 43, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 8.333%, Miss Rate = 91.667%, Disk Reads = 44, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 13.462%, Miss Rate = 86.539%, Disk Reads = 45, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 13.208%, Miss Rate = 86.792%, Disk Reads = 46, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 17.544%, Miss Rate = 82.456%, Disk Reads = 47, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 17.241%, Miss Rate = 82.759%, Disk Reads = 48, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 20.968%, Miss Rate = 79.032%, Disk Reads = 49, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 20.635%, Miss Rate = 79.365%, Disk Reads = 50, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 23.881%, Miss Rate = 76.119%, Disk Reads = 51, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 23.529%, Miss Rate = 76.471%, Disk Reads = 52, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 26.389%, Miss Rate = 73.611%, Disk Reads = 53, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 26.027%, Miss Rate = 73.973%, Disk Reads = 54, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 26.667%, Miss Rate = 73.333%, Disk Reads = 55, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 30.864%, Miss Rate = 69.136%, Disk Reads = 56, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 31.325%, Miss Rate = 68.675%, Disk Reads = 57, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 34.831%, Miss Rate = 65.169%, Disk Reads = 58, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Wrote 15000 bytes total
+Read 2000 bytes from offset 11000
+PASS
+
+Test 4: Persistence
+Second run, verifying data (size=1000)
+Cache Miss: Hit Rate = 39.175%, Miss Rate = 60.825%, Disk Reads = 59, Disk Writes = 0, Miss Handling Latency = 4.00ms
+PASS
+Deleted for clean test
+
+Finished OS tests
+No runnable processes - exiting!
+GracefulExit: closing filesystem and exiting simulator
+Exiting at program request.
+Instructions executed: 11050809
+Time simulated: 11.051 secs
+Real time elapsed: 0.285 secs
+Execution rate: 38.81M simulated instructions per real second.
+make[1]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/ostests'

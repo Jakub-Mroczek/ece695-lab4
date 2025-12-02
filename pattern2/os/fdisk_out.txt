@@ -1,0 +1,71 @@
+cd ../apps/fdisk; make && make run
+make[1]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/fdisk'
+cd fdisk; make
+make[2]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/fdisk/fdisk'
+make[2]: Nothing to be done for 'top'.
+make[2]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/fdisk/fdisk'
+make[1]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/fdisk'
+make[1]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/fdisk'
+cd ../../os; make; cd ../bin; dlxsim -x os.dlx.obj -a -D F -u fdisk.dlx.obj; ee469_fixterminal
+make[2]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/os'
+make[2]: Nothing to be done for 'default'.
+make[2]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/os'
+Stack=0x1fffc4, pc starting at 0x18e70
+Got 4 arguments.
+Available memory: 0x53204 -> 0x200000.
+Argument count is 4.
+Argument 0 is -D.
+Argument 1 is F.
+Argument 2 is -u.
+Argument 3 is fdisk.dlx.obj.
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 1, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 2, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 3, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 4, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 5, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 6, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 7, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 8, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 9, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 10, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 11, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 12, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 13, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 14, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 15, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 16, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 17, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 18, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 19, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 20, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 21, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 22, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 23, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 24, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 25, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 26, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 27, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 28, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 29, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 30, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 31, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 32, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 33, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 34, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 35, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 36, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 37, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 38, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 39, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 40, Disk Writes = 0, Miss Handling Latency = 4.00ms
+DfsOpenFileSystem: filesystem opened successfully
+fdisk (31): Formatted DFS disk for 67108864 bytes.
+No runnable processes - exiting!
+GracefulExit: closing filesystem and exiting simulator
+DfsCloseFileSystem: filesystem not open!
+Exiting at program request.
+Instructions executed: 51444843
+Time simulated: 51.445 secs
+Real time elapsed: 1.309 secs
+Execution rate: 39.31M simulated instructions per real second.
+make[1]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/fdisk'

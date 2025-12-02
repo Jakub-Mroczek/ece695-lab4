@@ -1,0 +1,120 @@
+cd ../apps/file_api_test; make && make run
+make[1]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/file_api_test'
+cd file_api_test; make
+make[2]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/file_api_test/file_api_test'
+make[2]: Nothing to be done for 'top'.
+make[2]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/file_api_test/file_api_test'
+make[1]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/file_api_test'
+make[1]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/file_api_test'
+cd ../../os; make; cd ../bin; dlxsim -x os.dlx.obj -a -D F -u file_api_test.dlx.obj; ee469_fixterminal
+make[2]: Entering directory '/home/min/a/jmrocze/ece695/lab4/flat/os'
+make[2]: Nothing to be done for 'default'.
+make[2]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/os'
+Stack=0x1fffbc, pc starting at 0x18f20
+Got 4 arguments.
+Available memory: 0x53204 -> 0x200000.
+Argument count is 4.
+Argument 0 is -D.
+Argument 1 is F.
+Argument 2 is -u.
+Argument 3 is file_api_test.dlx.obj.
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 1, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 2, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 3, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 4, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 5, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 6, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 7, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 8, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 9, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 10, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 11, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 12, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 13, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 14, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 15, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 16, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 17, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 18, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 19, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 20, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 21, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 22, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 23, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 24, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 25, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 26, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 27, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 28, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 29, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 30, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 31, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 32, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 33, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 34, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 35, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 36, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 37, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 38, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 39, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 40, Disk Writes = 0, Miss Handling Latency = 4.00ms
+DfsOpenFileSystem: filesystem opened successfully
+Starting file API tests
+
+Test 1: Write and read
+TrapFileOpenHandler: just parsed filename (test.txt) from trapArgs
+TrapFileOpenHandler: just parsed mode (w) from trapArgs
+TrapFileOpenHandler: calling FileOpen("test.txt", "w")
+Cache Miss: Hit Rate = 0.000%, Miss Rate = 100.000%, Disk Reads = 41, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Wrote 50 bytes
+TrapFileOpenHandler: just parsed filename (test.txt) from trapArgs
+TrapFileOpenHandler: just parsed mode (r) from trapArgs
+TrapFileOpenHandler: calling FileOpen("test.txt", "r")
+Read and verified 50 bytes
+
+Test 2: Append mode
+TrapFileOpenHandler: just parsed filename (test.txt) from trapArgs
+TrapFileOpenHandler: just parsed mode (a) from trapArgs
+TrapFileOpenHandler: calling FileOpen("test.txt", "a")
+Appended 5 bytes
+TrapFileOpenHandler: just parsed filename (test.txt) from trapArgs
+TrapFileOpenHandler: just parsed mode (r) from trapArgs
+TrapFileOpenHandler: calling FileOpen("test.txt", "r")
+Full file: Hello, this is a test of the file API! 123456789
+
+Test 3: Large file
+TrapFileOpenHandler: just parsed filename (large.txt) from trapArgs
+TrapFileOpenHandler: just parsed mode (w) from trapArgs
+TrapFileOpenHandler: calling FileOpen("large.txt", "w")
+Cache Miss: Hit Rate = 8.696%, Miss Rate = 91.304%, Disk Reads = 42, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Cache Miss: Hit Rate = 8.511%, Miss Rate = 91.489%, Disk Reads = 43, Disk Writes = 0, Miss Handling Latency = 4.00ms
+Wrote 2000 bytes
+TrapFileOpenHandler: just parsed filename (large.txt) from trapArgs
+TrapFileOpenHandler: just parsed mode (r) from trapArgs
+TrapFileOpenHandler: calling FileOpen("large.txt", "r")
+Verified 2000 bytes
+
+Test 4: Seek
+TrapFileOpenHandler: just parsed filename (test.txt) from trapArgs
+TrapFileOpenHandler: just parsed mode (r) from trapArgs
+TrapFileOpenHandler: calling FileOpen("test.txt", "r")
+Read from pos 7: this is a 
+After seek: of the fil
+
+Test 5: Delete
+TrapDeleteCloseHandler: just parsed filename (large.txt) from trapArgs
+TrapFileOpenHandler: just parsed filename (large.txt) from trapArgs
+TrapFileOpenHandler: just parsed mode (r) from trapArgs
+TrapFileOpenHandler: calling FileOpen("large.txt", "r")
+FileOpen: file does not exist
+Delete verified
+
+All tests passed!
+No runnable processes - exiting!
+GracefulExit: closing filesystem and exiting simulator
+Exiting at program request.
+Instructions executed: 11487389
+Time simulated: 11.487 secs
+Real time elapsed: 0.294 secs
+Execution rate: 39.03M simulated instructions per real second.
+make[1]: Leaving directory '/home/min/a/jmrocze/ece695/lab4/flat/apps/file_api_test'
